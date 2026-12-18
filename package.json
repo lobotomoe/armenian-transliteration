@@ -1,6 +1,6 @@
 {
   "name": "armenian-transliteration",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "description": "Multi-standard Armenian transliteration (BGN/PCGN, ISO 9985, Hübschmann-Meillet, ALA-LC, ՀՍՏ 393-2017, Russian geographic profiles, Russian proper names, IPA)",
   "keywords": [
     "armenian",
