@@ -2,7 +2,7 @@
   "targetLanguage": null,
   "targetScript": "latin",
   "scriptCode": "Latn",
-  "profileIds": ["bgn-pcgn", "iso-9985", "hubschmann-meillet", "ala-lc"],
+  "profileIds": ["bgn-pcgn", "iso-9985", "hubschmann-meillet", "ala-lc", "hst-393-2017"],
   "aliases": {},
   "profiles": {
     "bgn-pcgn": {
@@ -80,6 +80,20 @@
           "kind": "secondary-reference",
           "year": 2009,
           "url": "https://transliteration.eki.ee/pdf/Armenian_2.0.pdf"
+        }
+      ]
+    },
+    "hst-393-2017": {
+      "label": "ՀՍՏ 393-2017 System B (Armenian national standard)",
+      "domain": "romanization",
+      "authority": "National Body for Standardization and Metrology of the Republic of Armenia (SARM)",
+      "year": 2017,
+      "sources": [
+        {
+          "title": "ՀՍՏ 393-2017 «Հայկական այբուբենի տառերի գրադարձությունը լատիներեն այբուբենի տառերով. Կանոններ և կիրառման ցուցումներ» / Transliteration of Armenian characters into Latin characters. Rules and guidance for application",
+          "kind": "official-standard",
+          "year": 2017,
+          "url": "https://www.mineconomy.am/media/23959/HST_393-2017_AM.pdf"
         }
       ]
     }

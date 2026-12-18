@@ -140,6 +140,34 @@ const canonicalProfiles = {
       "Note 6 lowercase 'եվ → eʹv' word-start soft-sign exception (with lexical exceptions ևեթ, ևս) is NOT implemented; 'եվ' always maps to 'ev'.",
     ],
   },
+  "hst-393-2017": {
+    id: "hst-393-2017",
+    canonicalId: "hst-393-2017",
+    status: "canonical",
+    label: "ՀՍՏ 393-2017 System B (Armenian national standard)",
+    targetLanguage: null,
+    targetScript: "latin",
+    scriptCode: "Latn",
+    domain: "romanization",
+    authority: "National Body for Standardization and Metrology of the Republic of Armenia (SARM)",
+    year: 2017,
+    aliases: [],
+    sources: [
+      {
+        title:
+          "ՀՍՏ 393-2017 «Հայկական այբուբենի տառերի գրադարձությունը լատիներեն այբուբենի տառերով. Կանոններ և կիրառման ցուցումներ» / Transliteration of Armenian characters into Latin characters. Rules and guidance for application",
+        kind: "official-standard",
+        year: 2017,
+        url: "https://www.mineconomy.am/media/23959/HST_393-2017_AM.pdf",
+      },
+    ],
+    notes: [
+      "System B (simple transliteration) of the standard; its System A is ISO 9985 (profile iso-9985).",
+      "Section 5.2 applies System B to given names and surnames; the Republic of Armenia passport rules refer to this standard for the Latin name.",
+      "ե → ye word-initially, e elsewhere including after vowels; ո → vo word-initially with no ով exception; ու → u and և → ev in every position.",
+      "Not in the table: standalone ւ takes System A's w; classical եւ reads as և (ev); punctuation as in the other Latin profiles.",
+    ],
+  },
   "ru-geo-kt-1974": {
     id: "ru-geo-kt-1974",
     canonicalId: "ru-geo-kt-1974",

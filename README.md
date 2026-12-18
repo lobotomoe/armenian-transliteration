@@ -1,6 +1,6 @@
 # Armenian Transliteration
 
-Multi-standard Armenian transliteration library with IPA phonemic transcription. Supports 10 canonical transliteration profiles with full type safety and 1200+ tests.
+Multi-standard Armenian transliteration library with IPA phonemic transcription. Supports 11 canonical transliteration profiles with full type safety and 1200+ tests.
 
 ## Installation
 
@@ -27,6 +27,10 @@ transliterate("Երևան", { standard: "hubschmann-meillet" });
 // ALA-LC (Library of Congress, 2022)
 transliterate("Երևան", { standard: "ala-lc" });          // "Erevan" (no Ye prefix)
 transliterate("պատսպարան", { standard: "ala-lc" });     // "patʹsparan" (soft sign)
+
+// Armenian national standard ՀՍՏ 393-2017, System B (names in RA passports)
+transliterate("Թագուհի", { standard: "hst-393-2017" }); // "Thaguhi"
+transliterate("Ոսկան", { standard: "hst-393-2017" });   // "Voskan"
 
 // Russian geographic names (Kuzmina-Tumanyan 1974)
 transliterate("Երևան", { standard: "ru-geo-kt-1974" });  // "Ереван"
@@ -70,6 +74,7 @@ profiles["ru-proper-vartapetyan-1961"].domain; // "proper-names"
 | ISO 9985           | `iso-9985`           | Latin    | Yes        | International standard with diacritics    |
 | Hübschmann-Meillet | `hubschmann-meillet` | Latin    | Yes        | Classical academic system                 |
 | ALA-LC             | `ala-lc`             | Latin    | No         | Library of Congress                       |
+| ՀՍՏ 393-2017       | `hst-393-2017`       | Latin    | No         | Armenian national standard, System B (names) |
 | Russian Geographic KT 1974 | `ru-geo-kt-1974` | Cyrillic | No         | Geographic names (Kuzmina-Tumanyan 1974)  |
 | Russian Geographic RA 2011 | `ru-geo-ra-2011` | Cyrillic | No         | Geographic names (Republic of Armenia 2011) |
 | Russian Proper Names Vartapetyan 1961 | `ru-proper-vartapetyan-1961` | Cyrillic | No         | Proper names: given names, surnames, geographic names |
@@ -81,6 +86,7 @@ profiles["ru-proper-vartapetyan-1961"].domain; // "proper-names"
 
 - **BGN/PCGN** is checked against the UK/PCGN 2022 validation PDF and Thomas T. Pedersen's EKI cross-table.
 - **ALA-LC** follows the 2022 Library of Congress Armenian Romanization Table. Key rules encoded: word-initial `ե → y` only when followed by a vowel (Classical, note 2); word-initial `յ → ḥ` (note 4); soft-sign `ʹ` (U+02B9) for the bigrams `Գհ Դզ Կհ Սհ Տս` (note 3); `եւ → ew` Classical (note 5) vs `և → ev` modern ligature (note 6). The word-start `եվ → eʹv` soft-sign exception (note 6) has two lexical exceptions (`ևեթ`, `ևս`) and is not implemented; `եվ` always maps to `ev`. West Armenian bracketed alternates (note 1) are not emitted.
+- **ՀՍՏ 393-2017** encodes System B of the Armenian national standard (Appendix 1); its System A is ISO 9985. Every example of Appendix 1 is a test, except two that contradict the table's own փ → ph (Parandzem, Paylak).
 - **ISO 9985** uses U+02BF (modifier letter left half ring) for aspirates, per ISO 9985:1996.
 - **Hübschmann-Meillet** follows Pedersen's EKI cross-table (column H-M); `ու → u` as a digraph; aspirates use U+02BF; `ը → ə` (U+0259 schwa).
 - `ru-geo-kt-1974` follows Kuzmina-Tumanyan's 1974 instruction for Armenian SSR geographic names.
@@ -149,7 +155,7 @@ Returns an array of all supported canonical standard IDs.
 
 ## Features
 
-- **10 canonical transliteration profiles** — BGN/PCGN, ISO 9985, Hübschmann-Meillet, ALA-LC, Russian geographic KT 1974, Russian geographic RA 2011, Russian proper names Vartapetyan 1961, Russian phonetic Eastern, IPA (Western & Eastern Armenian)
+- **11 canonical transliteration profiles** — BGN/PCGN, ISO 9985, Hübschmann-Meillet, ALA-LC, ՀՍՏ 393-2017, Russian geographic KT 1974, Russian geographic RA 2011, Russian proper names Vartapetyan 1961, Russian phonetic Eastern, IPA (Western & Eastern Armenian)
 - **Declarative standard definitions** — each standard is a data object, not imperative code
 - **Proper tokenizer** — no temporary Unicode symbol hacks
 - **Case preservation** — uppercase, lowercase, and title case handled correctly

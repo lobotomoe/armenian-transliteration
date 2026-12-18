@@ -182,7 +182,7 @@ describe("integration: full text transliteration", () => {
 
   describe("listStandards", () => {
     test("returns canonical standards", () => {
-      expect(listStandards()).toHaveLength(10);
+      expect(listStandards()).toHaveLength(11);
     });
 
     test("includes all expected standard identifiers", () => {

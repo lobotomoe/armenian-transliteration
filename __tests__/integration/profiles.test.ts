@@ -52,7 +52,7 @@ describe("profile metadata", () => {
   });
 
   test("lists canonical profiles", () => {
-    expect(listProfiles()).toHaveLength(10);
+    expect(listProfiles()).toHaveLength(11);
   });
 
   test("groups Russian profiles by target language", () => {

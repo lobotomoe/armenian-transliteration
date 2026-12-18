@@ -3,7 +3,8 @@ export type LatinStandard =
   | "bgn-pcgn"
   | "iso-9985"
   | "hubschmann-meillet"
-  | "ala-lc";
+  | "ala-lc"
+  | "hst-393-2017";
 
 /** Cyrillic-script transliteration standards */
 export type CyrillicStandard =

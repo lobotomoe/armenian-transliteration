@@ -2,6 +2,7 @@ import { bgnPcgn } from "../../src/standards/latin/bgn-pcgn.js";
 import { iso9985 } from "../../src/standards/latin/iso-9985.js";
 import { hubschmannMeillet } from "../../src/standards/latin/hubschmann-meillet.js";
 import { alaLc } from "../../src/standards/latin/ala-lc.js";
+import { hst3932017 } from "../../src/standards/latin/hst-393-2017.js";
 import { ruGeoKt1974 } from "../../src/standards/cyrillic/ru-geo-kt-1974.js";
 import { ruGeoRa2011 } from "../../src/standards/cyrillic/ru-geo-ra-2011.js";
 import { ruProperVartapetyan1961 } from "../../src/standards/cyrillic/ru-proper-vartapetyan-1961.js";
@@ -16,6 +17,7 @@ const standards: TransliterationStandard[] = [
   iso9985,
   hubschmannMeillet,
   alaLc,
+  hst3932017,
   ruGeoKt1974,
   ruGeoRa2011,
   ruProperVartapetyan1961,

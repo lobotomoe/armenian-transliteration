@@ -36,6 +36,26 @@ Sources:
 - [ALA-LC Armenian Romanization Table, 2022 version](https://www.loc.gov/catdir/cpso/romanization/armenian.pdf)
 - [Thomas T. Pedersen, Transliteration of Armenian, Rev. 2.0 (ALA-LC 1997 column, historical)](https://transliteration.eki.ee/pdf/Armenian_2.0.pdf)
 
+## `hst-393-2017`
+
+System B (simple transliteration) of the Armenian national standard ՀՍՏ 393-2017,
+in force since 2017-11-15. Section 5.2 applies it to given names and surnames,
+and the Republic of Armenia passport rules refer to it for the Latin name. Its
+System A is ISO 9985 (`iso-9985`).
+
+- `ե → ye` at the start of a word, `e` elsewhere, including after a vowel.
+- `ո → vo` at the start of a word, `o` elsewhere; no exception for initial `ով`.
+- `ու → u` and `և → ev` in every position.
+- Aspirates are digraphs: `թ th`, `փ ph`, `ճ tch`; `ց → c`, `ք → q`, `ը → i`.
+- Not in the table: a standalone `ւ` takes System A's `w`, classical `եւ` reads
+  as `և`, punctuation maps as in the other Latin profiles.
+- Two examples of Appendix 1 contradict its own `փ → ph` row (Փառանձեմ
+  "Parandzem", Փայլակ "Paylak"); the profile follows the row.
+
+Sources:
+
+- [ՀՍՏ 393-2017, Transliteration of Armenian characters into Latin characters. Rules and guidance for application (SARM)](https://www.mineconomy.am/media/23959/HST_393-2017_AM.pdf)
+
 ## `iso-9985`
 
 ISO 9985:1996 reversible romanization with diacritics. Aspirates use U+02BF
